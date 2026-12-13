@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adem — Security-focused full-stack developer</title>
+    <meta
+      name="description"
+      content="Adem builds security tooling, full-stack platforms with FastAPI and React, and cinematic WebGL experiences."
+    />
+    <meta property="og:title" content="Adem — Security-focused full-stack developer" />
+    <meta
+      property="og:description"
+      content="Security tooling, full-stack platforms and cinematic WebGL experiences."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#05060a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark"></span>adem
+      </a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow mono"><span class="dot"></span> security · full-stack · webgl</p>
+        <h1 class="hero-title">
+          <span class="line"><span>Adem</span></span>
+        </h1>
+        <p class="hero-role">
+          Security-focused <em>full-stack</em> developer.
+        </p>
+        <p class="hero-lede">
+          I build tools that help defenders see their networks clearly, platforms
+          that keep teams talking, and web experiences that feel alive.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#work">View work</a>
+          <a class="btn btn-ghost" href="https://github.com/ademmrewind" target="_blank" rel="noopener">
+            GitHub ↗
+          </a>
+        </div>
+        <div class="scroll-hint mono" aria-hidden="true">scroll<span></span></div>
+      </section>
+
+      <section id="about" class="section about">
+        <p class="section-tag mono">01 — About</p>
+        <div class="about-grid">
+          <h2 class="reveal">
+            Where <span class="accent">defense</span> meets
+            <span class="accent-2">craft</span>.
+          </h2>
+          <div class="about-copy reveal">
+            <p>
+              My work sits between two worlds. On one side: SOC workflows, asset
+              inventory, service monitoring and alerting — the unglamorous plumbing
+              that keeps infrastructure safe. On the other: interfaces and 3D scenes
+              built with the same care as a design studio.
+            </p>
+            <p>
+              I like owning a product end to end — the FastAPI service, the Postgres
+              schema, the React interface, the deploy script and the shader on the
+              landing page.
+            </p>
+          </div>
+        </div>
+        <dl class="stats reveal">
+          <div><dt class="mono">Focus</dt><dd>Security tooling</dd></div>
+          <div><dt class="mono">Backend</dt><dd>Python · FastAPI</dd></div>
+          <div><dt class="mono">Frontend</dt><dd>React · Three.js</dd></div>
+          <div><dt class="mono">Public repos</dt><dd id="repo-count">—</dd></div>
+        </dl>
+      </section>
+
+      <section id="work" class="section work">
+        <p class="section-tag mono">02 — Selected work</p>
+        <h2 class="reveal">Things I've shipped.</h2>
+        <div id="featured" class="featured"></div>
+        <h3 class="more-title mono reveal">// more on github</h3>
+        <ul id="more" class="more"></ul>
+      </section>
+
+      <section id="stack" class="section stack">
+        <p class="section-tag mono">03 — Stack</p>
+        <h2 class="reveal">Tools I reach for.</h2>
+        <div class="stack-grid reveal">
+          <div class="stack-col">
+            <h3 class="mono">security</h3>
+            <ul>
+              <li>Asset inventory &amp; service monitoring</li>
+              <li>Team chat &amp; SOC workflows</li>
+              <li>Hardened deploys &amp; RBAC</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3 class="mono">backend</h3>
+            <ul>
+              <li>Python · FastAPI · Pydantic</li>
+              <li>SQLAlchemy · Alembic · PostgreSQL</li>
+              <li>Linux · Nginx · systemd</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3 class="mono">frontend</h3>
+            <ul>
+              <li>React · TypeScript · Vite</li>
+              <li>TanStack Query · React Router</li>
+              <li>Three.js · GLSL · GSAP</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <p class="section-tag mono">04 — Contact</p>
+        <h2 class="contact-title reveal">
+          Got an idea?<br /><span class="accent">Let's build it.</span>
+        </h2>
+        <a class="btn btn-primary btn-big reveal" href="https://github.com/ademmrewind" target="_blank" rel="noopener">
+          github.com/ademmrewind ↗
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer mono">
+      <span>© <span id="year"></span> Adem</span>
+      <span>Built with Three.js &amp; Vite · hosted on GitHub Pages</span>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
