@@ -130,7 +130,12 @@ renderMore(fallbackRepos);
 watch();
 
 loadRepos().then((repos) => {
-  const visible = repos.filter((r) => !r.fork && !r.private);
+  const visible = repos.filter(
+    (r) =>
+      !r.fork &&
+      !r.private &&
+      r.name.toLowerCase() !== `${GITHUB_USER}.github.io`,
+  );
   document.getElementById("repo-count").textContent = String(visible.length);
   renderFeatured(visible);
   renderMore(visible);
